@@ -33,8 +33,13 @@ namespace Loop
             {
                 Console.WriteLine(i);
             }
-            
-
+            //
+            int start1 = 35;
+            int end1 = 28;
+             for(int i= start1; i >= end1; i--)
+            {
+                Console.WriteLine(i);
+            }
         }
     }
 }
