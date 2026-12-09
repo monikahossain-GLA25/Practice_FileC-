@@ -26,6 +26,15 @@ namespace Loop
             {
                 Console.WriteLine(i);
             }
+            //Problem 4 — Dynamic Forward Loop
+            int start = 15;
+            int end = 21;
+            for(int i = start; i <= end; i++)
+            {
+                Console.WriteLine(i);
+            }
+            
+
         }
     }
 }
