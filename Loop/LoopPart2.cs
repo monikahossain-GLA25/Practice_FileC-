@@ -49,6 +49,23 @@ namespace Loop
                 Console.Write(" Dynamic Forward Step Size: ");
                 Console.WriteLine(i);
             }
+            //Problem 7 — Dynamic Backward Step Size
+            int start3 = 50;
+            int end3 = 10;
+            int step2 = 10;
+            for(int i= start3; i>=end3; i= -step2)
+            {
+                Console.Write(" Dynamic Backward Step Size: ");
+                Console.WriteLine(i);
+            }
+            //Problem 8 — Exactly N Forward Numbers
+            int forward = 45;
+            int total = 7;
+            for (int i = forward; i <= total + forward - 1; i++)
+            {
+                Console.WriteLine(i);
+            }
+            //Problem 9
         }
     }
 }
