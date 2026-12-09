@@ -9,9 +9,20 @@ namespace Loop
         public static void Main(string[] args)
         {
             Console.WriteLine("Try clicking the Run button.");
-            
 
+            //Problem 1-Forward with step size
             for (int i = 7; i <= 49; i+=7)
+            {
+                Console.WriteLine(i);
+            }
+            //Problem 2 Backward with step size
+            for (int i = 40; i >= 8; i-=8)
+            {
+                Console.Write(" Backward with step size ");
+                Console.WriteLine(i);
+            }
+            //Problem 3 — Backward crossing zero
+            for(int i = 10; i >= -10; i-=5)
             {
                 Console.WriteLine(i);
             }
