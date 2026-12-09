@@ -33,11 +33,20 @@ namespace Loop
             {
                 Console.WriteLine(i);
             }
-            //
+            //Problem 5 — Dynamic Backward Loop
             int start1 = 35;
             int end1 = 28;
              for(int i= start1; i >= end1; i--)
             {
+                Console.WriteLine(i);
+            }
+            //Problem 6 -Dynamic Forward Step Size
+            int start2 = 4;
+            int end2 = 28;
+            int step = 4;
+            for(int i=start2; i <=end2; i+= step)
+            {
+                Console.Write(" Dynamic Forward Step Size: ");
                 Console.WriteLine(i);
             }
         }
